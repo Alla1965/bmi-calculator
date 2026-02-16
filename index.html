@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <title>Frontend Mentor | Body Mass Index Calculator</title>
+
+<!-- ________________ FONT________________ -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Kumbh+Sans:wght,YOPQ@100..900,300&display=swap" rel="stylesheet">
+   
+  <!-- ________________ STYLE________________ -->
+
+    <link rel="stylesheet" href="assets/css/style-design.css" />
+    <link rel="stylesheet" href="assets/css/style-main.css" />
+    <link rel="stylesheet" href="assets/css/style-main-media.css" />
+
+</head>
+<body>
+
+  <!-- ==========HEADER==================== -->
+
+  <header class="header-container">
+     
+ <!-- _____________H1+TEXT_________________ -->
+
+    <article class="main-title ">
+      <img 
+         class="logo-ring" 
+         src="assets/images/logo.svg"
+         width="40"
+         height="40"
+         alt="Logo"
+         loading="lazy"
+         />
+         <div class="h1-text-wrapper">
+  
+          <h1 class="title-h1 text-preset-2">Body Mass Index Calculator</h1>
+          <p class="title-text text-preset-6-regular"> Better understand your weight in relation to your height using our 
+            body mass index (BM) calculator. While BMI is not the sole determinant 
+           of a healthy weight, it offers a valuable starting point to evaluate 
+           your overall health and well-being.</p> 
+
+    </div>
+    </article>
+
+<!-- ________________DATA ENTER________________ -->
+    <div class="data-result-wrapper">
+    <section class="data-enter">
+      <h2 class="data-h2 text-preset-4">Enter your details below</h2>
+
+  <!-- ________________ TOGGLE METRIC SYSTEM -________________ -->
+  <!-- ________________ Выбор метрической системы ________________ -->
+     
+       <fieldset class="unit-switch">
+
+      <legend class="unit-switch__legend hidden">Choosing metric system</legend>
+    
+    
+      <div class="data-input-metric ">
+     
+       <input 
+        class="metric-choice hidden"  
+        type="radio" 
+        id="metric" 
+        name="units" 
+        value="metric" checked>
+
+       <label class="metric-choice-lbl  text-preset-6-semi-bold"  for="metric">Metric</label>
+    
+       <input 
+        class="metric-choice hidden"  
+        type="radio" 
+        id="imperial" 
+        name="units"  
+        value="imperial">
+
+       <label class="metric-choice-lbl text-preset-6-semi-bold"  for="imperial">Imperial</label>
+       </div>
+     </fieldset>
+
+  <!-- ________________ INPUTS WEIGHT HEIGHT FOR METRIC ________________ -->
+  <!-- ________________ Ввод данных для метрической системы ________________ -->
+    
+       <div class="metric-form__fields ">
+
+    <!-- ________________ Height ________________ -->
+    <div class="form-field-metric">
+      <label class="form-field-lbl text-preset-7-regular" for="height-metric" >Height</label>
+
+      <div class="form-field-metric__control">
+        <input
+          class="form-field__input text-preset-4"
+          type="number"
+          id="height-metric"
+          name="height"
+          placeholder="0"
+          value="185"
+          aria-describedby="height-unit"
+        >
+        <span class="form-field__unit text-preset-4"  id="height-unit">cm</span>
+      </div>
+    </div>
+
+    <!-- _________Weight____________ -->
+
+    <div class="form-field-metric">
+      <label for="weight-metric" class="form-field-lbl text-preset-7-regular">Weight</label>
+      <div class="form-field-metric__control">
+        <input
+          class="form-field__input text-preset-4"
+          type="number"
+          id="weight-metric"
+          name="weight"
+          placeholder="0"
+          value="80"
+          aria-describedby="weight-unit"
+        >
+        <span class="form-field__unit text-preset-4" id="weight-unit">kg</span>
+      </div>
+    </div>
+      </div>
+
+     <!-- </fieldset> -->
+               
+ <!-- ________________INPUTS WEIGHT HEIGHT FOR IMPERIAL ________________ -->
+ <!-- ________________ Ввод данных для имперской системы________________ -->
+
+     <!-- <fieldset class="data-input-imperial  "> -->
+     
+     
+      <div class="imperial-form__fields hidden">
+
+    <!-- ____________Height imperial__________ -->
+
+    <div class="form-field-imperial ">
+      <label class="form-field-lbl text-preset-7-regular" for="height-imperial-ft" >Height</label>
+      <div class="field-imperial-wrapper">
+      <div class="form-field-imperial__control height-row">
+        <input
+          class="form-field__input text-preset-4"
+          type="number"
+          id="height-imperial-ft"
+          name="height"
+          placeholder="0"
+          value="5"
+          aria-describedby="height-unit-ft"
+        >
+        <span class="form-field__unit text-preset-4"  id="height-unit-ft">ft</span>
+      </div>
+
+      <div class="form-field-imperial__control weight-row">
+        <input
+          class="form-field__input text-preset-4"
+          type="number"
+          id="height-imperial-in"
+          name="height"
+          placeholder="0"
+          value="11"
+          aria-describedby="height-unit-in"
+        >
+        <span class="form-field__unit text-preset-4" id="height-unit-in">in</span>
+      </div>
+       </div>
+    </div>
+
+    <!-- _______________ Weight imperial______________ -->
+
+    <div class="form-field-imperial">
+      <label for="weight-imperial-st" class="form-field-lbl text-preset-7-regular">Weight</label>
+       <div class="field-imperial-wrapper">
+      <div class="form-field-imperial__control">
+        <input
+          class="form-field__input text-preset-4"
+          type="number"
+          id="weight-imperial-st"
+          name="weight"
+          placeholder="0"
+          value="11"
+          aria-describedby="weight-unit"
+        >
+        <span class="form-field__unit text-preset-4" id="weight-unit-st">st</span>
+      </div>
+
+       <div class="form-field-imperial__control text-preset-4">
+        <input
+          class="form-field__input text-preset-4"
+          type="number"
+          id="weight-imperial-lbs"
+          name="weight"
+          placeholder="0"
+          value="4"
+          aria-describedby="weight-unit"
+        >
+        <span class="form-field__unit" id="weight-unit-lbs">lbs</span>
+      </div>
+
+    </div>
+    </div>
+      </div>
+
+     <!-- </fieldset> -->
+
+    </section>
+
+<!-- ________________RESULT________________ -->
+
+    <section class="result" aria-labelledby="result-title">
+  <h2 id="result-title" class="hidden">BMI Result</h2>
+      <p class="result-title text-preset-6-semi-bold">Your BMI is…</p>
+      <div class="result-value text-preset-2">22.0</div>
+      <p class="result-desc text-preset-7-regular" id="bmiText">
+        Your BMI suggests you're 
+         <strong id="bmiCategory">a healthy weight.</strong>. 
+          
+         Your ideal weight is between 
+         <strong id="bmiRange">9st 6lbs - 12st 10lbs</strong>.
+ 
+      </p>
+    </section>
+</div>
+    </header>
+
+ <!-- ==================MAIN======================== -->
+
+  <main class="container">
+    <!-- <div class="container"> -->
+
+<!-- ________________ HERO________________ -->
+      <section class="hero" aria-labelledby="bmi-meaning-title">
+         <figure class="hero-figure">
+
+        <img 
+         class="image-man" 
+         src="assets/images/image-man-eating.webp"
+         width="375"
+         height="354"
+         alt="A man eating a healthy meal at a table"
+         loading="lazy"
+         />
+          </figure>
+
+       <div class="hero-title-wrapper">
+         <h2 class="hero-title  text-preset-3" id="bmi-meaning-title">What your BMI result means</h2>
+         <p class="hero-text text-preset-6-regular"> A BMI range of 18.5 to 24.9 is considered a 'healthy weight.' Maintaining a 
+          healthy weight may lower your chances of experiencing health issues later on, 
+          such as obesity and type 2 diabetes. Aim for a nutritious diet with reduced 
+          fat and sugar content, incorporating ample fruits and vegetables. Additionally, 
+         strive for regular physical activity, ideally about 30 minutes daily for 
+         five days a week. </p>
+       </div>
+
+      </section>
+
+<!-- ________________ BENEFITS________________ -->
+
+    <section
+     class="benefits"
+     aria-labelledby="health-benefits-title" >
+
+    <!-- ________________ невидимый заголовок________________ --> 
+    <h2 id="health-benefits-title" class="hidden">
+    Health benefits
+    </h2>
+
+  <ul class="benefits-list">
+    <li class="benefit-item">
+      <div class="benefit-icon" aria-hidden="true">
+        <img
+         class="benefit-img"
+          src="assets/images/icon-eating.svg"
+          alt="Image eating"
+          width="64"
+          height="64"
+          loading="lazy"
+        />
+      </div>
+
+      <div class="benefit-content">
+        <h4 class="benefit-title text-preset-4">Healthy eating</h4>
+        <p class="benefit-text text-preset-6-regular">
+          Healthy eating promotes weight control, disease prevention,
+          better digestion, immunity, mental clarity, and mood.
+        </p>
+      </div>
+    </li>
+
+    <li class="benefit-item">
+      <div class="benefit-icon" aria-hidden="true">
+        <img
+          class="benefit-img"
+          src="assets/images/icon-exercise.svg"
+          alt="Image exercise"
+          width="64"
+          height="64"
+          loading="lazy"
+        />
+      </div>
+
+      <div class="benefit-content">
+        <h4 class="benefit-title text-preset-4">Regular exercise</h4>
+        <p class="benefit-text text-preset-6-regular">
+          Exercise improves fitness, aids weight control, elevates mood,
+          and reduces disease risk, fostering wellness and longevity.
+        </p>
+      </div>
+    </li>
+
+    <li class="benefit-item">
+      <div class="benefit-icon" aria-hidden="true">
+        <img
+          class="benefit-img"
+          src="assets/images/icon-sleep.svg"
+          alt="Image sleep"
+          width="64"
+          height="64"
+          loading="lazy"
+        />
+      </div>
+
+      <div class="benefit-content">
+        <h3 class="benefit-title text-preset-4">Adequate sleep</h3>
+        <p class="benefit-text text-preset-6-regular">
+          Sleep enhances mental clarity, emotional stability, and physical
+          wellness, promoting overall restoration and rejuvenation.
+        </p>
+      </div>
+    </li>
+  </ul>
+</section>
+
+<!-- ________________LIMITATION________________ -->
+
+      <section
+       class="limitations"
+       aria-labelledby="limitations-title"
+      >
+      <article class="limitations-header">
+    <h2 id="limitations-title" class="limitations-title text-preset-3">
+      Limitations of BMI
+    </h2>
+
+    <p class="limitations-intro text-preset-6-regular">
+      Although BMI is often a practical indicator of healthy weight, it is not
+      suited for every person. Specific groups should carefully consider their
+      BMI outcomes, and in certain cases, the measurement may not be beneficial
+      to use.
+    </p>
+      </article>
+
+  <ul class="limitations-list">
+
+    <li class="limitation-item">
+      <div class="limitation-icon" aria-hidden="true">
+        <img
+          src="assets/images/icon-gender.svg"
+          alt="Image gender"
+          width="32"
+          height="32"
+          loading="lazy"
+          role="presentation"
+        />
+        <h3 class="limitation-title text-preset-5"> Gender</h3>
+      </div>
+         
+        <p class="limitation-text text-preset-6-regular">
+          The development and body fat composition of girls and boys vary with
+          age. Consequently, a child's age and gender are considered when
+          evaluating their BMI.
+        </p>
+          </li>
+
+    <li class="limitation-item">
+      <div class="limitation-icon" aria-hidden="true">
+        <img
+          src="assets/images/icon-age.svg"
+          alt="Image age"
+          width="32"
+          height="32"
+          loading="lazy"
+          role="presentation"
+        />
+        <h3 class="limitation-title text-preset-5">Age</h3>
+      </div>
+     
+        <p class="limitation-text text-preset-6-regular">
+          In aging individuals, increased body fat and muscle loss may cause BMI
+          to underestimate body fat content.
+        </p>
+          </li>
+
+    <li class="limitation-item">
+      <div class="limitation-icon" aria-hidden="true">
+        <img
+          src="assets/images/icon-muscle.svg"
+          alt="Image muscle"
+          width="32"
+          height="32"
+          loading="lazy"
+          role="presentation"
+        />
+        <h3 class="limitation-title text-preset-5">Muscle</h3> 
+      </div>
+        
+       <p class="limitation-text text-preset-6-regular">
+          BMI may misclassify muscular individuals as overweight or obese, as it
+          does not differentiate muscle from fat.
+        </p>
+      
+    </li>
+
+    <li class="limitation-item">
+      <div class="limitation-icon" aria-hidden="true">
+        <img
+          src="assets/images/icon-pregnancy.svg"
+          alt="Image pregnancy "
+          width="32"
+          height="32"
+          loading="lazy"
+          role="presentation"
+        />
+        <h3 class="limitation-title text-preset-5">Pregnancy</h3>
+      </div>
+
+        <p class="limitation-text text-preset-6-regular">
+          Expectant mothers experience weight gain due to their growing baby.
+          Maintaining a healthy pre-pregnancy BMI is advisable to minimise
+          health risks for both mother and child.
+        </p>
+      
+    </li>
+
+    <li class="limitation-item">
+      <div class="limitation-icon" aria-hidden="true">
+        <img
+          src="assets/images/icon-race.svg"
+          alt="Image race"
+          width="32"
+          height="32"
+          loading="lazy"
+          role="presentation"
+        />
+        <h3 class="limitation-title text-preset-5">Race</h3>
+      </div>
+    
+        <p class="limitation-text text-preset-6-regular">
+          Certain health concerns may affect individuals of some Black and Asian
+          origins at lower BMIs than others. To learn more, it is advised to
+          discuss this with your GP or practice nurse.
+        </p>
+         </li>
+  </ul>
+      </section>
+
+  </main>
+
+  
+   <script src="assets/js/main.js"></script>
+</body>
+
+</html>

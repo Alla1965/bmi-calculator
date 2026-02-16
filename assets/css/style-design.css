@@ -1,0 +1,118 @@
+ /* ===== CSS RESET / NORMALIZE ===== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+fieldset {
+  border: none;
+}
+
+legend {
+  border: none;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+  
+}
+
+
+
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+button {
+  border: none;
+    font: inherit;
+  cursor: pointer;
+}
+
+img {
+  display: block;
+  max-width: none;
+  height: auto;
+  
+}
+
+
+
+:root {
+  /* === Primary Colors === */
+  
+ --color-white: #ffffff;
+  --color-black:  hsl(0°, 0%, 0%);  
+  
+  
+        
+    /* === Grey Colors === */
+  
+    --color-grey-300: #ACC1DE;
+    --color-grey-500: #5E6E85;
+
+      /* === Blue Colors === */  
+
+   --color-blue-100: #E1E7FE;
+   --color-blue-300: #B3D3F1;
+   --color-blue-500: #345FF6;
+   --color-blue-900: #253347;
+ /* === Gradients === */
+  --gradient-primary: linear-gradient(90deg,#D6FCFE 0%, #D6E6FE 100%);}
+
+/* === Text Presets === */
+
+
+.text-preset-1 {
+     font-size: 64px;
+  line-height: 1.1;        /* 110% */
+  }
+
+.text-preset-2 {
+    font-size: 48px;
+  line-height: 1.1; 
+}
+
+.text-preset-3 {
+     line-height: 32px;
+     line-height: 1.1; 
+}
+
+.text-preset-4 {
+  font-size: 24px;
+  line-height: 29px;
+  }
+
+.text-preset-5 {
+   font-size: 20px;
+  }
+
+.text-preset-6-semi-bold {
+    font-size: 16px;
+   letter-spacing: 0;
+}
+.text-preset-6-regular {
+    font-size: 16px;
+   letter-spacing: 0;
+   font-weight: 400;
+}
+.text-preset-7-bold {
+    font-size: 14px;
+   letter-spacing: 0;
+   font-weight: bold;
+}
+
+.text-preset-7-regular {
+    font-size: 14px;
+   letter-spacing: 0;
+   font-weight: bold;
+     font-weight: 400;
+}
